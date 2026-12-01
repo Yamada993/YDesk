@@ -5,7 +5,7 @@
     <title>{{ $__env->yieldContent('title', __('common.sign_in')) }} | {{ config('app.name') }}</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <link rel="shortcut icon" href="{{ \App\Support\Asset::url('assets/images/cortendesk-sm.svg') }}">
+    <link rel="shortcut icon" href="{{ \App\Support\Asset::url('assets/images/ydesk-sm.svg') }}">
 
     <script src="{{ \App\Support\Asset::url('assets/js/theme-init.js') }}"></script>
     <link href="{{ \App\Support\Asset::url('assets/vendor/bootstrap/bootstrap.min.css') }}" rel="stylesheet" type="text/css"/>

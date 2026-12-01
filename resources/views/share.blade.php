@@ -9,8 +9,8 @@
     <meta name="referrer" content="no-referrer">
     <meta name="robots" content="noindex, nofollow">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <title>{{ __('shares.page_title') }} — CortenDesk</title>
-    <link rel="shortcut icon" href="{{ \App\Support\Asset::url('assets/images/cortendesk-sm.svg') }}">
+    <title>{{ __('shares.page_title') }} — YDesk</title>
+    <link rel="shortcut icon" href="{{ \App\Support\Asset::url('assets/images/ydesk-sm.svg') }}">
     <link rel="stylesheet" href="{{ \App\Support\Asset::url('assets/vendor/remixicon/remixicon.css') }}">
     <link rel="stylesheet" href="/rdclient/app.css?v={{ $rdVer }}">
     <style>

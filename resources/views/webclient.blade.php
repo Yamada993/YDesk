@@ -16,9 +16,9 @@
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <meta name="apple-mobile-web-app-title" content="CortenDesk">
+    <meta name="apple-mobile-web-app-title" content="YDesk">
     <link rel="apple-touch-icon" href="/rdclient/logo.png">
-    <link rel="shortcut icon" href="{{ \App\Support\Asset::url('assets/images/cortendesk-sm.svg') }}">
+    <link rel="shortcut icon" href="{{ \App\Support\Asset::url('assets/images/ydesk-sm.svg') }}">
     <script src="{{ \App\Support\Asset::url('assets/js/theme-init.js') }}"></script>
     <link rel="stylesheet" href="{{ \App\Support\Asset::url('assets/vendor/remixicon/remixicon.css') }}">
     <link rel="stylesheet" href="/rdclient/app.css?v={{ $rdVer }}">
