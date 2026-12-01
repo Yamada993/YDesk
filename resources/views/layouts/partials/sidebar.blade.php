@@ -2,10 +2,10 @@
 
     <a href="{{ route('overview') }}" class="rd-sidebar-logo">
         <span class="rd-logo-lg">
-            <img src="{{ asset('assets/images/cortendesk-logo-light.svg') }}" alt="CortenDesk" height="24"/>
+            <img src="{{ asset('assets/images/ydesk-logo-light.svg') }}" alt="YDesk" height="24"/>
         </span>
         <span class="rd-logo-sm">
-            <img src="{{ asset('assets/images/cortendesk-sm.svg') }}" alt="CortenDesk" height="52" class="mx-auto d-block"/>
+            <img src="{{ asset('assets/images/ydesk-sm.svg') }}" alt="YDesk" height="52" class="mx-auto d-block"/>
         </span>
     </a>
 
