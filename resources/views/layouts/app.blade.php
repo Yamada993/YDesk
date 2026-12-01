@@ -5,9 +5,9 @@
     <meta charset="utf-8"/>
     <title>{{ $__env->yieldContent('title', __('common.console')) }} | {{ config('app.name') }}</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="CortenDesk — self-hosted RustDesk server console"/>
+    <meta name="description" content="YDesk — self-hosted RustDesk server console"/>
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <link rel="shortcut icon" href="{{ \App\Support\Asset::url('assets/images/cortendesk-sm.svg') }}">
+    <link rel="shortcut icon" href="{{ \App\Support\Asset::url('assets/images/ydesk-sm.svg') }}">
 
     <!-- Theme + sidebar state before first paint (no flash) -->
     <script src="{{ \App\Support\Asset::url('assets/js/theme-init.js') }}"></script>
@@ -36,7 +36,7 @@
                             <div class="rd-page-head">
                                 <div class="rd-page-crumbs">
                                     <ol class="breadcrumb m-0">
-                                        <li class="breadcrumb-item"><a href="{{ route('overview') }}">CortenDesk</a></li>
+                                        <li class="breadcrumb-item"><a href="{{ route('overview') }}">YDesk</a></li>
                                         @hasSection('subtitle')
                                             <li class="breadcrumb-item"><a href="javascript:void(0);">@yield('subtitle')</a></li>
                                         @endif
