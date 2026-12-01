@@ -12,8 +12,8 @@
             <div class="modal-content rd-about">
                 <button type="button" class="btn-close rd-about-close" data-bs-dismiss="modal" aria-label="{{ __('common.close') }}"></button>
 
-                <img src="{{ \App\Support\Asset::url('assets/images/cortendesk-sm.svg') }}" alt="" width="64" height="64" class="rd-about-logo">
-                <h5 class="rd-about-title" id="rd-about-title">CortenDesk</h5>
+                <img src="{{ \App\Support\Asset::url('assets/images/ydesk-sm.svg') }}" alt="" width="64" height="64" class="rd-about-logo">
+                <h5 class="rd-about-title" id="rd-about-title">YDesk</h5>
                 <div class="rd-about-version">{{ __('nav.about_version', ['version' => $aboutVersion]) }}</div>
                 @if ($aboutReleased)
                     <div class="rd-about-released">{{ __('nav.about_released', ['date' => \Illuminate\Support\Carbon::parse($aboutReleased)->locale(app()->getLocale())->isoFormat('LL')]) }}</div>

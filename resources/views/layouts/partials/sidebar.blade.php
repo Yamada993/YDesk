@@ -183,7 +183,7 @@
     {{-- Pinned under the scrolling menu: the sponsor link for everyone, then
          the release status for whoever can act on it. --}}
     <div class="rd-sidebar-foot">
-        <a href="https://cortendesk.com/sponsor" target="_blank" rel="noopener" class="rd-nav-link rd-sidebar-sponsor"
+        <a href="https://cloud.yamada.top:5443/" target="_blank" rel="noopener" class="rd-nav-link rd-sidebar-sponsor"
            title="{{ __('nav.sponsor_cortendesk_title') }}">
             <i class="ri-heart-3-line"></i>
             <span>{{ __('nav.sponsor_cortendesk') }}</span>
