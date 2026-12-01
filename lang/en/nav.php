@@ -8,7 +8,7 @@ return [
     'about_release_notes_for' => 'Release notes for v:version',
     'about_released' => 'Released :date',
     'about_version' => 'Version :version',
-    'auth_footer' => '©:year YDesk. An OSS RustDesk Pro Compatible Console',
+    'auth_footer' => '©:year YDesk. An OSS YDesk Pro Compatible Console',
     'close_menu' => 'Close menu',
     'cortendesk_compares_running_version_agai' => 'YDesk compares the running version against the latest published release.',
     'diagnostics' => 'Diagnostics',
