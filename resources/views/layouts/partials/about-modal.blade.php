@@ -43,8 +43,8 @@
                 @endif
 
                 <div class="rd-about-foot">
-                    <a href="https://github.com/marcpope/cortendesk/blob/main/LICENSE" target="_blank" rel="noopener">{{ __('nav.about_license') }}</a>
-                    <p>{!! __('nav.about_copyright', ['year' => now()->year, 'author' => '<a href="https://github.com/marcpope" target="_blank" rel="noopener">Marc Pope</a>']) !!}</p>
+                    <a href="https://github.com/Yamada993/YDesk/blob/main/LICENSE" target="_blank" rel="noopener">{{ __('nav.about_license') }}</a>
+                    <p>{!! __('nav.about_copyright', ['year' => now()->year, 'author' => '<a href="https://github.com/Yamada993" target="_blank" rel="noopener">Yamada Elf</a>']) !!}</p>
                 </div>
             </div>
         </div>

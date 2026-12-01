@@ -98,8 +98,8 @@ it('shows the About dialog with version, release date and status', function () {
         ->and($html)->toContain('Version 0.8.0-beta.2')
         ->and($html)->toContain('Released November 5, 2026')
         ->and($html)->toContain('Release notes for v0.8.0-beta.2')
-        ->and($html)->toContain('<a href="https://github.com/marcpope" target="_blank" rel="noopener">Marc Pope</a>')
-        ->and($html)->toContain('<a href="https://github.com/marcpope/cortendesk/blob/main/LICENSE" target="_blank" rel="noopener">AGPL-3.0 license</a>')
+        ->and($html)->toContain('<a href="https://github.com/Yamada993" target="_blank" rel="noopener">Yamada Elf</a>')
+        ->and($html)->toContain('<a href="https://github.com/Yamada993/YDesk/blob/main/LICENSE" target="_blank" rel="noopener">AGPL-3.0 license</a>')
         ->and($html)->not->toContain('A new version is available');
 });
 

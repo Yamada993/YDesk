@@ -1,6 +1,6 @@
 {
-  "name": "CortenDesk Web Client",
-  "short_name": "CortenDesk",
+  "name": "YDesk Web Client",
+  "short_name": "YDesk",
   "display": "standalone",
   "scope": "/",
   "background_color": "#000000",
