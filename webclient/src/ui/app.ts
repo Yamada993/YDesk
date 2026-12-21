@@ -1,4 +1,4 @@
-// CortenDesk web client — main-thread UI shell: top bar, command dock, side panel, connect overlay.
+// YDesk web client — main-thread UI shell: top bar, command dock, side panel, connect overlay.
 //
 // DOM id contract (the Blade view provides some; each is created here if missing, and
 // #rd-canvas / #rd-side / #rd-overlay are normalized INTO #rd-viewport on mount):
@@ -697,7 +697,7 @@ export class RdApp {
       <div class="rd-tb-brand">
         <img src="/rdclient/logo.png" alt="" width="30" height="30">
         <span class="rd-tb-brandtext">
-          <span class="rd-tb-name">Corten<span>Desk</span></span>
+          <span class="rd-tb-name">Y<span>Desk</span></span>
           <span class="rd-tb-sub">${htl('rustdesk_remote_console')}</span>
         </span>
       </div>
@@ -3177,7 +3177,7 @@ export class RdApp {
           !!parseVirtualDisplayCapability(this.peerPlatform, this.platformAdditions);
         this.el.btnMonitors.hidden = this.displays.length < 2 && !hasDisplayControls;
         this.syncBar();
-        document.title = `${this.peerId} — CortenDesk`;
+        document.title = `${this.peerId} — YDesk`;
         break;
       }
       case 'switchDisplay': {
@@ -3590,7 +3590,7 @@ export class RdApp {
    * Apply a peer-advertised permission to the chrome.
    *
    * The peer is the only thing that ENFORCES these — a server policy (a
-   * CortenDesk strategy, or the user's own settings) is applied on the
+   * YDesk strategy, or the user's own settings) is applied on the
    * controlled machine, and it will refuse the capability whatever this client
    * does. Gating here is purely so the operator sees a disabled control instead
    * of clicking one that silently fails.
